@@ -1,4 +1,4 @@
-# ForkCast
+# ForkCast - ARCHIVED
 
 ## About ForkCast
 Forkcast is an open-source application designed to help users find meals they enjoy based on their preferences and meal history. A user will be able to choose a recipe from a list of ones they might enjoy, and see all of the ingredients for the dish, and the cooking instructions for it. Our product will enhance a user’s meals by expanding their culinary boundaries.
